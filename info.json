@@ -1,0 +1,9 @@
+{
+    "name": "blakeplayz-endgame",
+    "factorio_version": "2.1",
+    "version": "0.1.0",
+    "title": "Blakeplayz's Endgame",
+    "author": "Blakeplayz",
+    "description": "Adds a few new things in the endgame to make it more fun and interesting.",
+    "dependencies": ["base >= 2.1"]
+}
