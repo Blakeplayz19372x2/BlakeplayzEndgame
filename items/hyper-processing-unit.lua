@@ -1,5 +1,5 @@
-local hyper_processing_unit_recipe = table.deepcopy(data.raw["item"]["processing-unit"])
-local hyper_processing_unit_item = table.deepcopy(data.raw["recipe"]["processing-unit"])
+local hyper_processing_unit_item = table.deepcopy(data.raw["item"]["processing-unit"])
+local hyper_processing_unit_recipe = table.deepcopy(data.raw["recipe"]["processing-unit"])
 
 
 -- Set up the new item's names
@@ -15,3 +15,6 @@ hyper_processing_unit_recipe.ingredients = {
     {type = "fluid", name = "sulfuric-acid", amount = 5}
 }
 hyper_processing_unit_recipe.results = {{type = "item", name = "hyper-processing-unit-item", amount = 2}}
+
+data:extend({hyper_processing_unit_item})
+data:extend({hyper_processing_unit_recipe})

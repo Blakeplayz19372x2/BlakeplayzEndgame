@@ -7,7 +7,7 @@ local hyper_processor_research = table.deepcopy(data.raw.technology["processing-
 heavy_weapons_research.name = "heavy-weapons-research"
 heavy_weapons_research.localised_name = "Heavy weaponry"
 heavy_weapons_research.localised_description = "Heavier handheld weapons capable of inflicting huge damage to enemies."
-heavy_weapons_research.prerequisites = {"military-4", "uranium-ammo", "physical-projectile-damage-6", "heavy_alloy_research"}
+heavy_weapons_research.prerequisites = {"military-4", "uranium-ammo", "physical-projectile-damage-6", "heavy-alloy-research"}
 heavy_weapons_research.unit = {
     count = 1500,
     ingredients = {
@@ -82,3 +82,4 @@ hyper_processor_research.effects = {
 
 data:extend({heavy_alloy_research})
 data:extend({heavy_weapons_research})
+data:extend({hyper_processor_research})

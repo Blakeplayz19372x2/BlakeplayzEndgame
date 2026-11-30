@@ -12,7 +12,9 @@ heavyalloyrecipe.ingredients = {
     {type = "item", name = "steel-plate", amount = 1},
     {type = "item", name = "copper-plate", amount = 3}
 }
-heavyalloyrecipe.results = {{type = "item", name = "heavyalloyitem"}}
+heavyalloyrecipe.results = {
+    {type = "item", name = "heavy-alloy", amount = 1}
+}
 
 data:extend({heavyalloyitem})
 data:extend({heavyalloyrecipe})
