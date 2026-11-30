@@ -1,0 +1,18 @@
+local heavyalloyitem = table.deepcopy(data.raw["item"]["steel-plate"])
+local heavyalloyrecipe = table.deepcopy(data.raw["recipe"]["steel-plate"])
+
+-- Set the new item name
+heavyalloyitem.name = "heavy-alloy"
+heavyalloyitem.localised_name = "Heavy alloy"
+-- Set up the recipe
+heavyalloyrecipe.name = "heavy-alloy-recipe"
+heavyalloyrecipe.localised_name = "Heavy alloy"
+heavyalloyrecipe.energy_required = 24
+heavyalloyrecipe.ingredients = {
+    {type = "item", name = "steel-plate", amount = 2},
+    {type = "item", name = "copper-plate", amount = 3}
+}
+heavyalloyrecipe.results = {{type = "item", name = "heavyalloyitem"}}
+
+data:extend({heavyalloyitem})
+data:extend({heavyalloyrecipe})
