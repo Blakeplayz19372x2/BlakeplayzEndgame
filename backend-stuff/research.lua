@@ -2,6 +2,7 @@ local heavy_weapons_research = table.deepcopy(data.raw.technology["military-4"])
 local heavy_alloy_research = table.deepcopy(data.raw.technology["steel-processing"])
 local hyper_processor_research = table.deepcopy(data.raw.technology["processing-unit"])
 local thermonuclear_cell_research = table.deepcopy(data.raw.technology["kovarex-enrichment-process"])
+local power_armor_mk3_research = table.deepcopy(data.raw.technology["power-armor-mk2"])
 
 
 -- Heavy weapons research
@@ -79,7 +80,7 @@ hyper_processor_research.effects = {
     }
 }
 
---Thermonuclear science pack research
+--Thermonuclear fuel cell research
 thermonuclear_cell_research.name = "thermonuclear-fuel-cell-research"
 thermonuclear_cell_research.localised_name = "Thermonuclear fuel cell"
 thermonuclear_cell_research.localised_description = "Powerful, water-cooled nuclear fuel cells for hugely increased efficiency."
@@ -103,6 +104,31 @@ thermonuclear_cell_research.effects = {
     {
         type = "unlock-recipe",
         recipe = "thermonuclear-fuel-cell-recipe"
+    }
+}
+
+-- Power armor MK3 research
+power_armor_mk3_research.name = "power-armor-mk3-research",
+power_armor_mk3_research.localised_name = "Power armor MK3",
+power_armor_mk3_research.localised_description = "Extremely strong, durable armor with a massive equipment grid capable of holding huge amounts of equipment."
+power_armor_mk3_research.prerequisites = {"power-armor-mk3", "heavy-alloy-research", "military-4", "heavy-weaponry", "hyper-processor-research"}
+power_armor_mk3_research.unit = {
+    count = 4000,
+    ingredients = {
+        {"automation-science-pack", 1},
+        {"logistic-science-pack", 1},
+        {"chemical-science-pack", 1},
+        {"military-science-pack", 1},
+        {"production-science-pack", 1},
+        {"utility-science-pack", 1},
+        {"space-science-pack", 1}
+    }
+}
+
+power_armor_mk3_research.effects = {
+    {
+        type = "unlock-recipe",
+        recipe = "power-armor-mk3-recipe"
     }
 }
 
