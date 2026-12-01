@@ -109,4 +109,4 @@ thermonuclear_cell_research.effects = {
 data:extend({heavy_alloy_research})
 data:extend({heavy_weapons_research})
 data:extend({hyper_processor_research})
-data:extend{{thermonuclear_cell_research}}
+data:extend({thermonuclear_cell_research})

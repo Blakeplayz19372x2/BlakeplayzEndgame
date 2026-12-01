@@ -5,4 +5,4 @@ require("backend-stuff.research")
 -- Item lua files
 require("items.heavy-alloy")
 require("items.hyper-processing-unit")
-require("items.thermonuclear-cell.lua")
+require("items.thermonuclear-cell")
