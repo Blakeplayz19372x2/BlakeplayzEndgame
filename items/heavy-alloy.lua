@@ -5,6 +5,7 @@ local heavyalloyrecipe = table.deepcopy(data.raw["recipe"]["steel-plate"])
 heavyalloyitem.name = "heavy-alloy"
 heavyalloyitem.localised_name = "Heavy alloy"
 heavyalloyitem.icon = "__blakeplayz-endgame__/assets/heavy-alloy.png"
+heavyalloyitem.icon_size = 1254
 -- Set up the recipe
 heavyalloyrecipe.name = "heavy-alloy-recipe"
 heavyalloyrecipe.localised_name = "Heavy alloy"
