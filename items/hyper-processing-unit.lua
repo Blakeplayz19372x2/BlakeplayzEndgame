@@ -5,6 +5,7 @@ local hyper_processing_unit_recipe = table.deepcopy(data.raw["recipe"]["processi
 -- Set up the new item's names
 hyper_processing_unit_item.name = "hyper-processing-unit-item"
 hyper_processing_unit_item.localised_name = "Hyper processing unit"
+hyper_processing_unit_item.icon = "__blakeplayz-endgame__/assets/hyper-processor.png",
 -- Set up recipe
 hyper_processing_unit_recipe.name = "hyper-processing-unit-recipe"
 hyper_processing_unit_recipe.localised_name = "Hyper processing unit"

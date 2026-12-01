@@ -43,7 +43,8 @@ heavy_alloy_research.unit = {
         {"production-science-pack", 1},
         {"utility-science-pack", 1},
         {"space-science-pack", 1}
-    }
+    },
+    time = 30
 }
 
 heavy_alloy_research.effects = {
@@ -68,7 +69,8 @@ hyper_processor_research.unit = {
         {"production-science-pack", 1},
         {"utility-science-pack", 1},
         {"space-science-pack", 1}
-    }
+    },
+    time = 30
 }
 
 hyper_processor_research.effects = {

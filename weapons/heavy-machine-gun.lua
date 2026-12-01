@@ -7,11 +7,11 @@ hmg.name = "heavy-machine-gun"
 -- Change the slowdown factor
 hmg.attack_parameters.movement_slow_down_factor = 0.9
 -- Change the fire rate
-hmg.attack_parameters.cooldown = 2
+hmg.attack_parameters.cooldown = 1.5
 -- Change the range
 hmg.attack_parameters.range = 36
 -- Change the damage multiplier (basically gives the ammo it uses a damage bonus)
-hmg.attack_parameters.damage_modifier = 2.5
+hmg.attack_parameters.damage_modifier = 0.5
 
 -- Crafting recipe
 
