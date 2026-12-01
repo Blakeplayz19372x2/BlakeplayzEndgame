@@ -8,7 +8,7 @@ thermonuclear_cell_item.localised_name = "Thermonuclear cell"
 thermonuclear_cell_item.icon = "__blakeplayz-endgame__/assets/thermonuclear-cell.png"
 thermonuclear_cell_item.icon_size = 1254
 thermonuclear_cell_item.pictures = nil
-thermonuclear_cell_item.fuel_value = "32GJ"
+thermonuclear_cell_item.fuel_value = "128GJ"
 
 thermonuclear_cell_recipe.ingredients = {
     {type = "item", name = "uranium-fuel-cell", amount = 4},
