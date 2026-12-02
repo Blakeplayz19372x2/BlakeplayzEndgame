@@ -16,7 +16,7 @@ thermonuclear_cell_recipe.ingredients = {
     {type = "item", name = "iron-plate", amount = 2},
     {type = "fluid", name = "water", amount = 50}
 }
-thermonuclear_cell_recipe.result = {
+thermonuclear_cell_recipe.results = {
     {type = "item", name = "thermonuclear-fuel-cell-item", amount = 1}
 }
 thermonuclear_cell_recipe.icon_size = 1254

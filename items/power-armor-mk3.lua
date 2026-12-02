@@ -1,4 +1,4 @@
-local power_armor_mk3_item = table.deepcopy(data.raw["item"]["power-armor-mk2"])
+local power_armor_mk3_item = table.deepcopy(data.raw["armor"]["power-armor-mk2"])
 local power_armor_mk3_recipe = {
     type = "recipe",
     name = "power-armor-mk3",
@@ -10,9 +10,10 @@ local power_armor_mk3_recipe = {
         {type = "item", name = "hyper-processing-unit-item", amount = 150},
         {type = "item", name = "heavy-alloy", amount = 250},
         {type = "item", name = "quantum-module-item", amount = 1}
-    }
-    results = {{type = "item", name = "power-armor-mk3", amount = 1}}
+    },
+    results = {{type = "item", name = "power-armor-mk3-item", amount = 1}}
 }
+
 local huge_equipment_grid = {
     type = "equipment-grid",
     name = "huge-equipment-grid",
@@ -46,3 +47,6 @@ power_armor_mk3_item.resistances = {
 power_armor_mk3_item.inventory_size_bonus = 50
 power_armor_mk3_item.equipment_grid = "huge-equipment-grid"
 
+data:extend({power_armor_mk3_item})
+data:extend({power_armor_mk3_recipe})
+data:extend({huge_equipment_grid})

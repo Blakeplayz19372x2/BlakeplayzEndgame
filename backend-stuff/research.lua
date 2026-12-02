@@ -108,8 +108,8 @@ thermonuclear_cell_research.effects = {
 }
 
 -- Power armor MK3 research
-power_armor_mk3_research.name = "power-armor-mk3-research",
-power_armor_mk3_research.localised_name = "Power armor MK3",
+power_armor_mk3_research.name = "power-armor-mk3-research"
+power_armor_mk3_research.localised_name = "Power armor MK3"
 power_armor_mk3_research.localised_description = "Extremely strong, durable armor with a massive equipment grid capable of holding huge amounts of equipment."
 power_armor_mk3_research.prerequisites = {"power-armor-mk3", "heavy-alloy-research", "military-4", "heavy-weaponry", "hyper-processor-research"}
 power_armor_mk3_research.unit = {
@@ -136,3 +136,4 @@ data:extend({heavy_alloy_research})
 data:extend({heavy_weapons_research})
 data:extend({hyper_processor_research})
 data:extend({thermonuclear_cell_research})
+data:extend({power_armor_mk3_research})
